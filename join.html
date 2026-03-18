@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Join IPL Fan Army</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+color:white;
+overflow:hidden;
+
+background:linear-gradient(-45deg,#0f172a,#1e3a8a,#9333ea,#0f172a);
+background-size:400% 400%;
+animation:bgMove 12s ease infinite;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 80px;
+
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(12px);
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#ffcc00;
+}
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+}
+
+/* SECTION */
+
+.join-section{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+height:90vh;
+text-align:center;
+}
+
+.join-section h2{
+font-size:48px;
+margin-bottom:40px;
+color:#ffcc00;
+text-shadow:0 0 20px rgba(255,204,0,0.8);
+}
+
+/* FORM */
+
+.join-form{
+
+width:360px;
+display:flex;
+flex-direction:column;
+gap:18px;
+
+background:rgba(255,255,255,0.08);
+
+padding:40px;
+
+border-radius:18px;
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,0.2);
+
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+
+transition:0.5s;
+
+}
+
+.join-form input,
+.join-form select{
+
+padding:12px;
+border:none;
+border-radius:8px;
+outline:none;
+font-size:14px;
+background:rgba(255,255,255,0.9);
+
+}
+
+/* BUTTON */
+
+.btn{
+
+padding:12px;
+
+border:none;
+
+border-radius:8px;
+
+font-weight:600;
+
+font-size:15px;
+
+color:white;
+
+background:linear-gradient(45deg,#ff512f,#dd2476);
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* SUCCESS */
+
+.success{
+margin-top:10px;
+color:#00ffae;
+display:none;
+font-weight:500;
+}
+
+/* FAN COUNT */
+
+.fan-count{
+margin-top:15px;
+font-size:18px;
+color:#ffcc00;
+font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">🏏 IPL Fan Army</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+</ul>
+
+</nav>
+
+<section class="join-section">
+
+<h2>Join IPL Fan Army</h2>
+
+<form class="join-form" id="formBox">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<select id="team" required>
+
+<option value="">Select Favourite Team</option>
+
+<option value="#fdb913">Chennai Super Kings</option>
+<option value="#004ba0">Mumbai Indians</option>
+<option value="#ec1c24">Royal Challengers Bengaluru</option>
+<option value="#3a225d">Kolkata Knight Riders</option>
+<option value="#ff822a">Sunrisers Hyderabad</option>
+<option value="#17479e">Delhi Capitals</option>
+<option value="#ea1a85">Rajasthan Royals</option>
+<option value="#d71920">Punjab Kings</option>
+<option value="#1c1c1c">Gujarat Titans</option>
+<option value="#00aaff">Lucknow Super Giants</option>
+
+</select>
+
+<button type="button" class="btn" onclick="joinFan()">Join Now</button>
+
+<div class="success" id="successMsg">
+🎉 Welcome to IPL Fan Army!
+</div>
+
+<div class="fan-count" id="fanCount">
+Total Fans Joined: 0
+</div>
+
+</form>
+
+</section>
+
+<script>
+
+/* Load saved fan count */
+
+let count = localStorage.getItem("fanCount");
+
+if(count === null){
+count = 0;
+}
+
+document.getElementById("fanCount").innerText = "Total Fans Joined: " + count;
+
+/* Join Function */
+
+function joinFan(){
+
+let team = document.getElementById("team").value;
+
+if(team==""){
+alert("Please select your favourite team!");
+return;
+}
+
+/* increase fan count */
+
+count++;
+
+localStorage.setItem("fanCount", count);
+
+document.getElementById("fanCount").innerText = "Total Fans Joined: " + count;
+
+/* alert */
+
+alert("🎉 You successfully joined the IPL Fan Army!");
+
+/* Background change */
+
+document.body.style.background = team;
+
+/* Form effect */
+
+let form = document.getElementById("formBox");
+
+form.style.background="rgba(0,0,0,0.6)";
+form.style.border="2px solid white";
+form.style.boxShadow="0 0 35px rgba(0,0,0,0.8)";
+
+/* success message */
+
+document.getElementById("successMsg").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>

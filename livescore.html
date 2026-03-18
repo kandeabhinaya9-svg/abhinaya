@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPL Live Score</title>
+
+<style>
+
+/* ===== GLOBAL ===== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+min-height:100vh;
+color:white;
+display:flex;
+flex-direction:column;
+align-items:center;
+
+/* Moving Gradient */
+background: linear-gradient(-45deg,
+#0f2027,#203a43,#2c5364,#1a2980,#ff512f);
+
+background-size:400% 400%;
+animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Dark Overlay */
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:rgba(0,0,0,0.65);
+z-index:-1;
+}
+
+/* TITLE */
+
+h1{
+margin:35px 0;
+color:#ffcc00;
+text-shadow:0 0 20px #ffcc00;
+}
+
+/* GRID 2 ROWS 3 COLUMNS */
+
+.container{
+width:90%;
+max-width:1100px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+margin-bottom:50px;
+}
+
+/* CARD */
+
+.card{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,0.2);
+padding:25px;
+border-radius:18px;
+text-align:center;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #ffcc00;
+}
+
+.score{
+font-size:22px;
+color:#00ffcc;
+margin:10px 0;
+font-weight:bold;
+transition:0.3s;
+}
+
+/* BUTTON */
+
+button{
+margin-top:10px;
+padding:8px 16px;
+border:none;
+border-radius:25px;
+background:linear-gradient(45deg,#ffcc00,#ff6600);
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+.container{grid-template-columns:repeat(2,1fr);}
+}
+
+@media(max-width:600px){
+.container{grid-template-columns:1fr;}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🔥 IPL Live Scoreboard</h1>
+
+<div class="container">
+
+<div class="card">
+<h3>CSK vs MI</h3>
+<div class="score" id="match1">Loading...</div>
+</div>
+
+<div class="card">
+<h3>RCB vs KKR</h3>
+<div class="score" id="match2">Loading...</div>
+</div>
+
+<div class="card">
+<h3>SRH vs GT</h3>
+<div class="score" id="match3">Loading...</div>
+</div>
+
+<div class="card">
+<h3>RR vs DC</h3>
+<div class="score" id="match4">Loading...</div>
+</div>
+
+<div class="card">
+<h3>PBKS vs LSG</h3>
+<div class="score" id="match5">Loading...</div>
+</div>
+
+<div class="card">
+<h3>MI vs GT</h3>
+<div class="score" id="match6">Loading...</div>
+</div>
+
+</div>
+
+<button onclick="updateScores()">🔄 Refresh Scores</button>
+
+<script>
+
+/* ===== LIVE SCORE LOGIC ===== */
+
+function updateScores(){
+
+let scores = [
+"CSK 182/6 (20)",
+"RCB 170/5 (19.1)",
+"SRH 195/4 (20)",
+"RR 160/7 (18.3)",
+"PBKS 148/3 (17)",
+"MI 175/8 (20)"
+];
+
+for(let i=0;i<6;i++){
+let element = document.getElementById("match"+(i+1));
+element.style.opacity="0";
+
+setTimeout(()=>{
+element.innerText = scores[i];
+element.style.opacity="1";
+},200);
+}
+
+}
+
+/* Auto Load */
+window.onload = updateScores;
+
+/* Auto Update Every 10 Seconds */
+setInterval(updateScores,10000);
+
+</script>
+
+</body>
+</html>

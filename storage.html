@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+    // setitem storage:
+
+        localStorage.setItem("name","abhi");
+        localStorage.setItem("college","KLH");
+        localStorage.setItem("id","30157");
+        localStorage.setItem("city", "HYDERABAD");
+       let person =["xxx " , 8916 ," professor"];
+       localStorage.setItem("list",person);
+       let student={
+        name : "vaish",
+        id: 30157,
+        section:1
+       }
+       localStorage.setItem("student",JSON.stringify(student));
+
+       // remove item from storage:
+       localStorage.removeItem("student");
+       localStorage.removeItem("list");
+       localStorage.removeItem("city");
+
+
+       let fruits=["apple","banana","grapes"];
+       localStorage.setItem("fruitslist", JSON.stringify(fruits));
+
+       let storedfruits= JSON.parse(localStorage.getItem("fruits"));
+
+ 
+    </script>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhinaya | Portfolio</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#420968,#240867,#310251,#5d0158);
+    color:white;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:100%;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    color:#e7e75a;
+}
+
+nav ul{
+    display:flex;
+    gap:15px;
+    list-style:none;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00f5d4;
+}
+
+/* SECTIONS */
+section{
+    padding:90px 8%;
+}
+
+/* CARD */
+.card{
+    max-width:1100px;
+    margin:auto;
+    padding:35px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(0,245,212,0.4);
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.hero-text h1{
+    font-size:45px;
+}
+
+.hero-text span{
+    color:#00f5d4;
+}
+
+.hero-text p{
+    margin-top:15px;
+    line-height:1.6;
+}
+
+.hero-img img{
+    width:280px;
+    border-radius:50%;
+    border:4px solid #00f5d4;
+    box-shadow:0 0 30px rgba(0,245,212,0.6);
+    transition:0.4s;
+}
+
+.hero-img img:hover{
+    transform:scale(1.05);
+}
+
+/* SKILLS */
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:15px;
+}
+
+.skill{
+    padding:10px 20px;
+    background:rgba(255,255,255,0.12);
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.skill:hover{
+    background:#00f5d4;
+    color:black;
+    transform:scale(1.05);
+}
+
+/* PROJECTS */
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+    margin-top:15px;
+}
+
+.project{
+    padding:20px;
+    background:rgba(255,255,255,0.1);
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.project:hover{
+    background:#00f5d4;
+    color:black;
+    transform:scale(1.05);
+}
+
+.project-btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:8px 16px;
+    background:#3668e5;
+    color:white;
+    text-decoration:none;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.project-btn:hover{
+    background:white;
+    color:black;
+}
+
+/* CONTACT */
+.contact p{
+    margin:6px 0;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:rgba(0,0,0,0.5);
+    margin-top:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        gap:25px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>K.Abhinaya</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Qualification</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Hello, I'm <span>K.Abhinaya</span></h1>
+        <h2>B.Tech 1st Year Student</h2>
+        <h3><p>Passionate Web Developer focused on building modern, clean and professional websites with attractive UI.</p></h3>
+    </div>
+
+    <div class="hero-img">
+        <img src="WhatsApp Image 2026-02-12 at 09.33.45.jpeg">
+    </div>
+</section>
+
+<section id="about">
+<div class="card">
+<h2>About Me</h2>
+<h3> <p>
+I am a dedicated and hardworking B.Tech student with strong interest in front-end development, UI/UX design and problem solving.  
+I aim to become a skilled full-stack developer and contribute to innovative projects.  
+I continuously improve my skills and work on real-time projects to enhance my knowledge.
+</p> </h3>
+</div>
+</section>
+
+<section id="skills">
+<div class="card">
+<h2>Skills</h2>
+<div class="skills-container">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="card">
+<h2>Qualification</h2>
+<h3> <p><b>B.Tech:</b> KL University – 1st Year</p>
+<p><b>Intermediate:</b> MPC – 900 Marks</p>
+<p><b>SSC:</b> 530 Marks</p> </h3>
+</div>
+</section>
+
+<section id="projects">
+<div class="card">
+<h2>Projects</h2>
+<div class="project-grid">
+<div class="project">
+<h3>Website Project</h3>
+<p>HTML & CSS</p>
+<a href="ipl.html" class="project-btn">View</a>
+</div>
+
+<div class="project">
+<h3>All Projects</h3>
+<p>Responsive Design</p>
+<a href="allproj.html" class="project-btn">View</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="certifications">
+<div class="card">
+<h2>Certifications</h2>
+<p>✔ Web Development Basics</p>
+<p>✔ Java Programming</p>
+<p>✔ Front-End Development</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="card contact">
+<h2>Contact</h2>
+<p>Email: abhinaya@gmail.com</p>
+<p>Phone: 09876543123</p>
+</div>
+</section>
+
+<footer>
+© 2026 | K.Abhinaya | Portfolio
+</footer>
+
+</body>
+</html>

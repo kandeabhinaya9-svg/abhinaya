@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Admission Form</title>
+          <link rel="stylesheet" href="form1.css" >
+    </head>
+
+    <body> 
+        <form>
+            <h2  > Student Admission Form</h2>
+            <fieldset>
+                <legend> Personal details </legend>
+              <label>  Full Name</label>
+                <input type="text" required auto focus placeholder="Enter Full Name" > <br>
+                   <label> Email  </label>
+                 <input type="text" required auto focus placeholder="Enter Email" > <br>
+                 <label>  Password </label>
+                 <input type="password" min="6"  required auto focus placeholder="Enter Password" > <br>
+                 <label> Mobile Number</label> 
+                 <input type="tel" pattern="[0-9](10)"   required auto focus placeholder="Enter mobile number"> <br>
+                 <label> Date Of Birth </label> 
+                 <input type="date"  required auto focus placeholder="Enter DOB"> <br>
+                <label> Age</label>
+               <input type="number" min="17" max="70"   required auto focus placeholder=" Age"> <br>
+
+            </fieldset>
+            <fieldset>
+                <legend>
+                    Academic details     </legend>
+                    <select required>
+                   <option name="" >select </option>
+                   <option> B.tech</option>
+                    <option> BCA</option>
+                     <option> M.tech</option>
+                      <option> MCA</option>
+                       <option> Arts and Science</option>
+                    </select>
+                    <label> Branch </label>
+                    <input type="text"  list="branches">
+                    <datalist id="branches">
+                        <option> CSE</option>
+                        <option> ECE</option>
+                        <option> AIDS</option>
+                        <label>
+                            Percentage
+                        </label>
+                         <input type="range" min="35" max="100">
+                    </datalist>
+            </fieldset>
+
+            <fieldset> 
+                <legend> Preference </legend>
+                <label>  Gender </label>
+                <input type="radio" name="gender">Female
+                 <input type="radio" name="gender">Male
+                 <label> LANGUAGE KNOWN </label> <br>
+                 
+                 <input type="checkbox">Telugu <br>
+                 <input type="checkbox">Hindi <br>
+                 <input type="checkbox">English <br>
+
+                 <label> SUBMIT DOCUMENTS </label>
+                
+                 <input type="file">
+            </fieldset>
+            <button> Submit </button>
+            <button> Cancel </button>
+        </form>
+    </body>
+</html>

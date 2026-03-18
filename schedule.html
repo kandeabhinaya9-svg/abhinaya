@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IPL 2026 Schedule</title>
+
+<style>
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+/* BODY */
+
+body{
+background:#080808;
+color:white;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 8%;
+
+background:#111;
+
+border-bottom:2px solid #ff0058;
+
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#ddd;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#ff0058;
+}
+
+
+/* HERO */
+
+.schedule-hero{
+
+text-align:center;
+
+padding:120px 20px;
+
+background:linear-gradient(
+270deg,
+#ff0058
+);
+
+background-size:600% 600%;
+
+animation:heroMove 10s ease infinite;
+
+}
+
+.schedule-hero h1{
+
+font-size:55px;
+
+text-shadow:
+0 0 15px rgba(255,255,255,0.6),
+0 0 30px #ff0058;
+
+margin-bottom:10px;
+
+}
+
+.schedule-hero p{
+font-size:20px;
+opacity:0.9;
+}
+
+
+/* MATCH SECTION */
+
+.matches{
+
+padding:70px 8%;
+
+background:#225ff7;
+
+}
+
+
+/* GRID */
+
+.match-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+}
+
+
+/* CARD */
+
+.match-card{
+
+background:#121826;
+
+padding:25px;
+
+border-radius:12px;
+
+border:1px solid #1e2636;
+
+text-align:center;
+
+transition:0.35s;
+
+box-shadow:0 6px 20px rgba(252, 38, 38, 0.5);
+
+}
+
+.match-card:hover{
+
+transform:translateY(-8px) scale(1.04);
+
+box-shadow:
+0 0 25px #ff0058,
+0 0 40px rgba(0,198,255,0.4);
+
+border-color:#ff0058;
+
+}
+
+.match-no{
+
+color:#ff0058;
+
+font-weight:bold;
+
+font-size:14px;
+
+}
+
+.match-card h3{
+
+margin:12px 0;
+
+font-size:20px;
+
+}
+
+.match-card p{
+
+font-size:14px;
+
+opacity:0.8;
+
+}
+
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+
+padding:25px;
+
+background:#111;
+
+margin-top:40px;
+
+}
+
+
+/* HERO ANIMATION */
+
+@keyframes heroMove{
+
+0%{background-position:0% 50%}
+
+50%{background-position:100% 50%}
+
+100%{background-position:0% 50%}
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.schedule-hero h1{
+font-size:36px;
+}
+
+.nav-links{
+gap:15px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<nav class="navbar">
+
+<div class="logo">IPL Fan Zone</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Teams</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<section class="schedule-hero">
+
+<h1>🏏 IPL 2026 Schedule</h1>
+
+<p>20 Matches • Non Stop Cricket</p>
+
+</section>
+
+
+
+<section class="matches">
+
+<div class="match-grid">
+
+<div class="match-card">
+<span class="match-no">Match 1</span>
+<h3>KKR vs RCB</h3>
+<p>Mar 22</p>
+<p>Kolkata</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 2</span>
+<h3>SRH vs RR</h3>
+<p>Mar 23</p>
+<p>Hyderabad</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 3</span>
+<h3>CSK vs MI</h3>
+<p>Mar 23</p>
+<p>Chennai</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 4</span>
+<h3>DC vs LSG</h3>
+<p>Mar 24</p>
+<p>Vizag</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 5</span>
+<h3>GT vs PBKS</h3>
+<p>Mar 25</p>
+<p>Ahmedabad</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 6</span>
+<h3>RR vs KKR</h3>
+<p>Mar 26</p>
+<p>Guwahati</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 7</span>
+<h3>SRH vs LSG</h3>
+<p>Mar 27</p>
+<p>Hyderabad</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 8</span>
+<h3>CSK vs RCB</h3>
+<p>Mar 28</p>
+<p>Chennai</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 9</span>
+<h3>GT vs MI</h3>
+<p>Mar 29</p>
+<p>Ahmedabad</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 10</span>
+<h3>DC vs SRH</h3>
+<p>Mar 30</p>
+<p>Vizag</p>
+</div>
+
+  <div class="match-card">
+<span class="match-no">Match 11</span>
+<h3>RR vs CSK</h3>
+<p>📅 Mar 30</p>
+<p>📍 Jaipur</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 12</span>
+<h3>MI vs KKR</h3>
+<p>📅 Mar 31</p>
+<p>📍 Mumbai</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 13</span>
+<h3>LSG vs PBKS</h3>
+<p>📅 Apr 1</p>
+<p>📍 Lucknow</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 14</span>
+<h3>RCB vs GT</h3>
+<p>📅 Apr 2</p>
+<p>📍 Bengaluru</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 15</span>
+<h3>KKR vs SRH</h3>
+<p>📅 Apr 3</p>
+<p>📍 Kolkata</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 16</span>
+<h3>LSG vs MI</h3>
+<p>📅 Apr 4</p>
+<p>📍 Lucknow</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 17</span>
+<h3>CSK vs DC</h3>
+<p>📅 Apr 5</p>
+<p>📍 Chennai</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 18</span>
+<h3>PBKS vs RR</h3>
+<p>📅 Apr 5</p>
+<p>📍 Mullanpur</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 19</span>
+<h3>GT vs SRH</h3>
+<p>📅 Apr 6</p>
+<p>📍 Ahmedabad</p>
+</div>
+
+<div class="match-card">
+<span class="match-no">Match 20</span>
+<h3>RCB vs MI</h3>
+<p>📅 Apr 7</p>
+<p>📍 Bengaluru</p>
+</div>  
+
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 IPL Fan | ABHINAYA ❤️</p>
+
+</footer>
+
+</body>
+</html>
